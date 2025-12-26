@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neo Music Player</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!--  THEME TOGGLE -->
+<input type="checkbox" id="themeToggle" hidden>
+<label class="theme-btn" for="themeToggle">🌙</label>
+
+<div class="player">
+
+  <!-- ALBUM -->
+  <div class="album">
+    <img src="https://images.pexels.com/photos/164879/pexels-photo-164879.jpeg" alt="album">
+  </div>
+
+  <!--  SONG INFO -->
+  <h2>Lost In Waves</h2>
+  <p>Aero Beats</p>
+
+  <!--  PLAY / PAUSE TOGGLE -->
+  <input type="checkbox" id="playToggle" hidden>
+
+  <div class="controls">
+    <label for="playToggle" class="play-btn">
+      <span class="play"></span>
+      <span class="pause"></span>
+    </label>
+  </div>
+
+  <!--  EQUALIZER -->
+  <div class="equalizer">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!--  PROGRESS -->
+  <div class="progress">
+    <div class="progress-bar"></div>
+  </div>
+
+  <!--  VOLUME -->
+  <div class="volume">
+    
+    <input type="range">
+  </div>
+
+  <!-- PLAYLIST -->
+  <div class="playlist">
+    <div class="song">Retro Dream <span>3:45</span></div>
+    <div class="song">Sunset Ride <span>4:18</span></div>
+    <div class="song">Night Pulse <span>2:59</span></div>
+    <div class="song">Echoes <span>3:27</span></div>
+  </div>
+
+</div>
+
+</body>
+</html>
